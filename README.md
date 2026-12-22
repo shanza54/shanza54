@@ -1,33 +1,39 @@
+
 <h1 align="center">👋 Hi, I'm Shanza!</h1>
 
-<h3 align="center">🚀 AI Developer | Building practical AI tools and automation</h3>
+<h3 align="center">Python Developer | Generative AI Application Developer</h3>
 
 <p align="center">
-Passionate about building AI powered applications and automating real world workflows. I specialize in working with LLM APIs and turning them into deployed, usable products.
+Building practical AI applications using Python, LLM APIs, and REST API integrations. Interested in backend development and AI automation.
 </p>
 
 <br>
 
-### 🌐 Connect with me
+### 🌐 Connect with Me
+
 <p align="left">
-<a href="https://www.linkedin.com/in/shanza-ejaz-105434385/" target="_blank">
+<a href="https://www.linkedin.com/in/shanza-ejaz-105434385/">
 <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
 </a>
-<a href="https://huggingface.co/shanzaejaz" target="_blank">
-<img src="https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge" alt="Hugging Face"/>
+<a href="https://huggingface.co/shanzaejaz">
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 </a>
 </p>
 
 <br>
 
 ### 🛠️ Languages & Tools
+
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,git,github" alt="My Skills"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,fastapi,git,github,vscode" alt="Languages and Tools"/>
 </p>
 
 <br>
 
 ### 📌 Featured Project
 
-**[Switchboard — AI Persona Console](https://huggingface.co/spaces/shanzaejaz/Chat_Bot)**
-A multi-persona AI chatbot built with Gradio and the Groq API, supporting Llama 3.3 70B, deployed live on Hugging Face Spaces.
+**[BlastRadius — PR Blast Radius Reviewer](https://pr-blast-radius-reviewer.vercel.app/)**
+
+A developer tool that analyzes GitHub pull requests, visualizes file dependencies, identifies high-risk changes, and generates code review checklists.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pr-blast-radius-reviewer.vercel.app/)
